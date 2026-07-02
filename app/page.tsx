@@ -31,7 +31,7 @@ export default function Home() {
         <div className="container">
           <div className="eyebrow">
             <span className="dot" />
-            9 competitions running right now
+            10 competitions running right now
           </div>
           <h1>Every form is a<br />chance to <span className="lime-highlight">win.</span></h1>
           <p>Answer five quick questions on the topics you care about. Get entered into a real prize draw, themed to the survey. No catch.</p>
@@ -94,7 +94,7 @@ export default function Home() {
                   <circle cx="18" cy="16" r="3"/>
                   <path d="M10 14v2a3 3 0 0 0 3 3h2"/>
                 </svg>
-                <span className="card-status ending">Ending soon</span>
+                <span className="card-status">Live</span>
               </div>
               <div className="card-prize">R1 000</div>
               <div className="card-prize-label">Wellness voucher</div>
@@ -181,6 +181,19 @@ export default function Home() {
               <div className="card-prize">R1 000</div>
               <div className="card-prize-label">Cash</div>
               <div className="card-meta">Trading platform · 90 seconds</div>
+            </Link>
+
+            <Link href="https://submit.leadforms.co.za/debt-solutions" className="competition-card" target="_blank" rel="noopener noreferrer">
+              <div className="card-head">
+                <svg className="card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                  <path d="M6 2h9l3 3v17H6z"/>
+                  <path d="M9 12l2 2 4-4"/>
+                </svg>
+                <span className="card-status new">New</span>
+              </div>
+              <div className="card-prize">R1 000</div>
+              <div className="card-prize-label">Grocery voucher</div>
+              <div className="card-meta">Debt solutions · 90 seconds</div>
             </Link>
 
           </div>
