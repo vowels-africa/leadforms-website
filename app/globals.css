@@ -454,3 +454,33 @@ button { font-family: inherit; cursor: pointer; }
   gap: 18px;
 }
 .footer-links a:hover { opacity: 1; text-decoration: underline; }
+
+/* ---------- Thank you ---------- */
+.thank-you {
+  min-height: 100vh;
+}
+.thank-you-frame {
+  width: 100%;
+  max-width: 678px;
+  margin: 0 auto;
+  padding: max(48px, 8vh) 24px 80px;
+}
+.thank-you-copy p {
+  margin: 0 0 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.thank-you-copy strong {
+  font-weight: 700;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
