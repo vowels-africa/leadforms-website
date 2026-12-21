@@ -12,7 +12,7 @@ export default function Popia() {
       <main className="legal-page">
         <div className="container">
           <h1>POPIA Notice</h1>
-          <span className="legal-updated">Last updated: July 2026</span>
+          <span className="legal-updated">Last updated: December 2026</span>
           <div className="legal-prose">
             <p>This notice is provided in terms of <strong>section 18 of the Protection of Personal Information Act 4 of 2013 ("POPIA")</strong>.</p>
             <p>It sets out what personal information we collect from you, why we collect it, who we share it with, and your rights in relation to that information.</p>
@@ -45,7 +45,7 @@ export default function Popia() {
               <li>To select, notify, and deliver a prize to the winner</li>
               <li>To send you messages directly related to your entry</li>
               <li>To improve the Platform</li>
-              <li>To share your information with a single product partner relevant to the survey topic, who may contact you about product options. You consent to this when you tick the entry box to accept the competition terms, and you may withdraw this consent at any time (see section 9)</li>
+              <li>To share your information with a product partner relevant to the survey topic, who may contact you about product options, but only if you tick the separate, optional partner box on that survey. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 9)</li>
             </ul>
 
             <h2>6. Who do we share it with?</h2>

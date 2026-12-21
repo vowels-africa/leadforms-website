@@ -11,7 +11,7 @@ export default function Privacy() {
       <main className="legal-page">
         <div className="container">
           <h1>Privacy Policy</h1>
-          <span className="legal-updated">Last updated: July 2026</span>
+          <span className="legal-updated">Last updated: December 2026</span>
           <div className="legal-prose">
             <p>This Privacy Policy explains how <strong>leadforms</strong> ("we", "us", "the Platform") collects, uses, and protects your personal information.</p>
             <p>We respect your privacy and comply with the Protection of Personal Information Act 4 of 2013 ("POPIA").</p>
@@ -55,7 +55,7 @@ export default function Privacy() {
               <li>To send you transactional messages directly relating to your entry</li>
               <li>To improve the Platform and our service</li>
               <li>To comply with our legal obligations</li>
-              <li>To share your information with a single product partner relevant to the topic of the survey, who may contact you with product options. You consent to this when you tick the entry box to accept the competition terms, and you may withdraw this consent at any time (see section 7)</li>
+              <li>To share your information with a product partner relevant to the topic of the survey, who may contact you with product options, but only if you tick the separate, optional partner box on that survey. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 7)</li>
             </ul>
             <p>We do not use your information for any other purpose without your consent.</p>
 
