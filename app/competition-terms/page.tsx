@@ -29,6 +29,7 @@ export default function CompetitionTerms() {
               <li>Resident in the Republic of South Africa</li>
               <li>In possession of a valid South African identity number or passport</li>
               <li>Not employees, directors, agents, or service providers of the Promoter, its parent, subsidiaries, affiliates, or sponsors of the competition, nor immediate family members of any of the above</li>
+              <li>Meet any further entry criteria shown on the entry page of that competition</li>
             </ul>
 
             <h2>3. How to enter</h2>
