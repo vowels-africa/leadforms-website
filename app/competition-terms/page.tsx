@@ -12,7 +12,7 @@ export default function CompetitionTerms() {
       <main className="legal-page">
         <div className="container">
           <h1>Competition Terms and Conditions</h1>
-          <span className="legal-updated">Last updated: July 2026</span>
+          <span className="legal-updated">Last updated: December 2026</span>
           <div className="legal-prose">
             <p>These terms govern all promotional competitions run on <strong>leadforms.co.za</strong> (the "Platform"), operated by <strong>Ryyva (Pty) Ltd</strong>, trading as leadforms ("we", "us", "the Promoter").</p>
             <p>By entering any competition on the Platform, you agree to be bound by these terms together with any specific terms that apply to the individual competition you have entered.</p>
@@ -40,7 +40,7 @@ export default function CompetitionTerms() {
               <li>Provide your name, mobile number, and any other entry information requested</li>
               <li>Tick the consent box confirming that you are 18 or older, that you are resident in South Africa, and that you accept these terms and the Privacy Policy</li>
             </ol>
-            <p>Ticking the consent box is required to enter. It is the affirmative act by which you accept these terms, including the provisions on partner contact set out in clause 9.</p>
+            <p>Ticking the consent box is required to enter. It is the affirmative act by which you accept these terms. It does not give consent to be contacted by any product partner (see clause 9).</p>
             <p>You may enter each unique competition once per calendar month. Multiple entries from the same person within a single competition period will result in disqualification of all entries from that person.</p>
 
             <h2>4. Competition period</h2>
@@ -71,13 +71,14 @@ export default function CompetitionTerms() {
 
             <h2>9. Personal information and partner contact</h2>
             <p>The personal information you provide on entry will be processed in accordance with the <Link href="/privacy">Privacy Policy</Link> and <Link href="/popia">POPIA Notice</Link> published on the Platform.</p>
-            <p>When you tick the consent box to enter (clause 3), you consent to the Promoter sharing your details with a single product partner relevant to the topic of the survey you completed, so that the partner may contact you about relevant product options. The partner shared with you will always be relevant to the survey topic — for example, a life insurance survey may result in contact from a life insurance provider.</p>
+            <p>Some surveys include a separate, optional box asking whether a product partner relevant to the survey topic may contact you about relevant product options (for example, Miway for a car insurance survey). We share your details with that partner only if you tick that box. It is not ticked by default and is not required to enter.</p>
+            <p>Product partners, including Miway, are not the Promoter, sponsor or administrator of any competition. Ticking or not ticking a partner box, and accepting or declining a partner's offer, has no effect on your entry or your chances of winning.</p>
             <p>You may withdraw this consent at any time, at no cost, by:</p>
             <ul>
               <li>Replying STOP to any message you receive, or</li>
               <li>Emailing info-officer@leadforms.co.za</li>
             </ul>
-            <p>Withdrawing consent does not affect your entry into the draw. Your survey answers, including any timing and budget information you provide, form part of the information shared with the partner.</p>
+            <p>Withdrawing consent does not affect your entry into the draw. If you tick a partner box, your survey answers, including any timing and budget information you provide, form part of the information shared with that partner.</p>
 
             <h2>10. Disqualification</h2>
             <p>The Promoter reserves the right to disqualify any entry that is:</p>
