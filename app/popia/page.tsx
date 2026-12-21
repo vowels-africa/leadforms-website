@@ -45,13 +45,13 @@ export default function Popia() {
               <li>To select, notify, and deliver a prize to the winner</li>
               <li>To send you messages directly related to your entry</li>
               <li>To improve the Platform</li>
-              <li>To share your information with a product partner relevant to the survey topic, who may contact you about product options, but only if you tick the separate, optional partner box on that survey. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 9)</li>
+              <li>To share your information with a product partner relevant to the survey topic, who may contact you about product options, but only if you tick the separate, optional partner box on that survey, or ask for a quote on a partner's quote form. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 9)</li>
             </ul>
 
             <h2>6. Who do we share it with?</h2>
             <ul>
               <li><strong>Service providers</strong> who help us run the Platform, under written agreements requiring them to protect your information</li>
-              <li><strong>A product partner</strong> relevant to the survey topic, where you have consented by accepting the competition terms at entry. Only the one partner relevant to the survey topic receives your details</li>
+              <li><strong>A product partner</strong> relevant to the survey topic, but only where you have ticked the separate, optional partner box on that survey, or asked for a quote on a partner's quote form. Only the one partner relevant to the survey topic receives your details</li>
               <li><strong>Prize fulfilment partners</strong> where necessary to deliver a prize you have won</li>
               <li><strong>Authorities</strong> where required by law</li>
             </ul>

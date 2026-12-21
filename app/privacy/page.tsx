@@ -55,7 +55,7 @@ export default function Privacy() {
               <li>To send you transactional messages directly relating to your entry</li>
               <li>To improve the Platform and our service</li>
               <li>To comply with our legal obligations</li>
-              <li>To share your information with a product partner relevant to the topic of the survey, who may contact you with product options, but only if you tick the separate, optional partner box on that survey. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 7)</li>
+              <li>To share your information with a product partner relevant to the topic of the survey, who may contact you with product options, but only if you tick the separate, optional partner box on that survey, or ask for a quote on a partner's quote form. That box is not ticked by default, is not required to enter, and is separate from accepting the competition terms. You may withdraw this consent at any time (see section 7)</li>
             </ul>
             <p>We do not use your information for any other purpose without your consent.</p>
 
@@ -63,7 +63,7 @@ export default function Privacy() {
             <p>We share your information only with:</p>
             <ul>
               <li><strong>Service providers</strong> who help us run the Platform — including hosting, communications, and analytics providers. These providers process information on our behalf under written agreements that require them to protect it.</li>
-              <li><strong>A product partner</strong> relevant to the topic of the survey, where you have consented by accepting the competition terms at entry. Only the one partner relevant to the survey topic receives your details. You are told at the point of entry that this consent forms part of the competition terms.</li>
+              <li><strong>A product partner</strong> relevant to the topic of the survey, but only where you have ticked the separate, optional partner box on that survey, or asked for a quote on a partner's quote form. Only the one partner relevant to the survey topic receives your details.</li>
               <li><strong>Prize fulfilment partners</strong> where necessary to deliver a prize you have won.</li>
               <li><strong>Authorities</strong> where we are required to do so by law.</li>
             </ul>
